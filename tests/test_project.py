@@ -196,6 +196,74 @@ class StoryTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             film.cli(args)
 
+    @unittest.skipUnless(MEDIA, "install scripts/requirements.txt for render tests")
+    def test_nonintegral_second_many_shots_remain_at_30_fps(self):
+        """A 31-frame segment loses a third of a microsecond in concat.
+        Fifty-two segments are enough to move the final DTS by one 30 kHz tick.
+        """
+        import subprocess
+
+        import numpy as np
+        import soundfile as sf
+        from review import verify
+
+        work = produce.workspace(self.root)
+        n, total = 31, 55
+        vf, af = "video/test.mp4", "sound/test.flac"
+        subprocess.run(
+            [
+                produce.ffmpeg(),
+                "-v",
+                "error",
+                "-nostdin",
+                "-f",
+                "lavfi",
+                "-i",
+                "testsrc2=size=160x90:rate=30",
+                "-frames:v",
+                str(n),
+                "-c:v",
+                "libx264",
+                "-bf",
+                "2",
+                "-pix_fmt",
+                "yuv420p",
+                "-video_track_timescale",
+                "30000",
+                "-movie_timescale",
+                "30000",
+                str(work / vf),
+            ],
+            check=True,
+        )
+        x = np.sin(np.arange(n * story.STEP) * (2 * np.pi * 300 / story.RATE)) * 0.13
+        sf.write(work / af, np.column_stack([x, x]), story.RATE)
+        cuts = [
+            dict(
+                id=f"c{i}",
+                audio=af,
+                video=vf,
+                start=i * n,
+                edit=dict(lines=[], pages=[], frames=n, seconds=n / story.FPS),
+            )
+            for i in range(total)
+        ]
+        p = dict(
+            title="Thử nối",
+            width=160,
+            fps=30,
+            frames=n * total,
+            duration=n * total / 30,
+            muted=True,
+            chapters=[dict(title="Đầu", start=0), dict(title="Cuối", start=31 * 49)],
+            cuts=cuts,
+        )
+        dest = work / "trailer.mp4"
+        produce.mux(work, p, dest)
+        result = verify(dest, p)
+        self.assertEqual(result["frames"], n * total)
+        self.assertLessEqual(abs(result["samples"] - n * total * story.STEP), 1024)
+
 
 if __name__ == "__main__":
     unittest.main()

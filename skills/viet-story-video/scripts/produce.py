@@ -285,6 +285,10 @@ def mux(work, plan, tmp):
         "2",
         "-c:v",
         "copy",
+        # concat rounds clip lengths to microseconds. Snap PTS and DTS separately
+        # to the 30 fps grid in the 30 kHz track, preserving B-frame reordering.
+        "-bsf:v",
+        "setts=pts=round(PTS/1000)*1000:dts=round(DTS/1000)*1000:duration=1000",
         "-c:a",
         "aac",
         "-ar",
