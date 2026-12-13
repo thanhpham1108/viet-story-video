@@ -1,0 +1,139 @@
+{
+  "title": "Chuyến đò cuối",
+  "topic": "society",
+  "voice": "Thiện Minh",
+  "speed": 0.94,
+  "music": true,
+  "effects": true,
+  "pronounce": {"80%": "tám mươi phần trăm", "60%": "sáu mươi phần trăm"},
+  "sources": {
+    "truyen": "Tình huống tự sáng tác. Người, bến đò và số liệu đều hư cấu. Không miêu tả một dịch vụ có thật.",
+    "noi": "UNESCO World Heritage Centre, Hoi An Ancient Town, hồ sơ 948. https://whc.unesco.org/en/list/948/ Chỉ dùng vị trí địa lý gần đúng.",
+    "tinh": "Từ tình huống giả định. 8/10 = 0,8. 9/15 = 0,6. Số người còn lại lần lượt bằng 10 − 8 = 2 và 15 − 9 = 6."
+  },
+  "shots": [
+    {
+      "id": "ben",
+      "chapter": "Chuyến đò cuối",
+      "kind": "river",
+      "time": "dusk",
+      "tag": "MỘT CÂU CHUYỆN HƯ CẤU",
+      "title": "Chuyến đò / cuối",
+      "refs": ["truyen"],
+      "lines": [
+        "Chiều nay, chuyến đò cuối / chở được nhiều người hơn hôm qua.",
+        {"text": "Vậy sao trên bờ / lại có nhiều người đứng đợi hơn?", "pause": 1.04}
+      ]
+    },
+    {
+      "id": "noi",
+      "kind": "map",
+      "point": [108.3286, 15.8771],
+      "place": "Hội An",
+      "zoom": [68, 27],
+      "tag": "MIỀN TRUNG VIỆT NAM",
+      "title": "Một bến đò / tưởng tượng",
+      "refs": ["noi", "truyen"],
+      "lines": ["Hãy hình dung một bến đò nhỏ / ở vùng sông nước Hội An."]
+    },
+    {
+      "id": "tam-bang",
+      "kind": "village",
+      "sign": ["Đò chiều", "đã hết chỗ"],
+      "character": 0,
+      "refs": ["truyen"],
+      "lines": [
+        "Cứ đến lúc treo tấm bảng hết chỗ, / cô Thu lại quay nhìn dọc bờ sông.",
+        "Tối nay, cô mở sổ ra xem."
+      ]
+    },
+    {
+      "id": "cuon-so",
+      "kind": "book",
+      "chapter": "Hai dòng trong sổ",
+      "cover": ["Sổ bến đò", "Ngày thứ nhất"],
+      "tag": "HÔM QUA",
+      "title": "8 người / qua sông",
+      "refs": ["truyen"],
+      "lines": ["Hôm qua, có 10 người tới bến. / 8 người lên đò, 2 người ở lại."]
+    },
+    {
+      "id": "ngay-hai",
+      "kind": "study",
+      "title": "9 người / qua sông",
+      "tag": "HÔM NAY",
+      "character": 0,
+      "refs": ["truyen"],
+      "lines": [
+        "Hôm nay, cô chở được 9 người.",
+        {"text": "Nhưng có tới 15 người muốn sang sông.", "pause": 0.8}
+      ]
+    },
+    {
+      "id": "doan",
+      "kind": "question",
+      "title": "Còn mấy người / trên bờ?",
+      "tag": "THỬ TÍNH NHẨM",
+      "refs": ["truyen"],
+      "lines": ["Nếu đứng cạnh cô Thu, / bạn sẽ đếm được mấy người còn lại?"],
+      "hold": 3.2
+    },
+    {
+      "id": "loi-giai",
+      "kind": "chart",
+      "chapter": "Nhìn cả hai phía",
+      "title": "Người còn trên bờ",
+      "rows": [["Hôm qua", 2], ["Hôm nay", 6]],
+      "unit": "người",
+      "max": 6,
+      "refs": ["tinh"],
+      "lines": [
+        "Hôm qua chỉ có 2 người.",
+        "Còn hôm nay, 15 trừ 9, / còn tới 6 người."
+      ]
+    },
+    {
+      "id": "doi-goc",
+      "transition": "dip",
+      "kind": "chart",
+      "title": "Trong số người tới bến",
+      "tag": "TỈ LỆ ĐƯỢC LÊN ĐÒ",
+      "rows": [["8 trên 10", 80], ["9 trên 15", 60]],
+      "unit": "%",
+      "max": 100,
+      "refs": ["tinh"],
+      "lines": [
+        "Hôm qua, 80% số người tới bến / được qua sông.",
+        "Hôm nay, tỉ lệ ấy chỉ còn 60%."
+      ]
+    },
+    {
+      "id": "tro-ve",
+      "kind": "river",
+      "time": "night",
+      "tag": "CÂU HỎI MANG VỀ",
+      "title": "Bao nhiêu / trên tổng số / bao nhiêu?",
+      "refs": ["truyen", "tinh"],
+      "lines": [
+        "Vậy là đò chở thêm một người, / mà bờ sông vẫn đông hơn.",
+        {"text": "Lần tới, khi nghe một con số, / thử hỏi thêm một câu.", "pause": 0.82},
+        {"text": "Bao nhiêu, trên tổng số bao nhiêu?", "pause": 1.12}
+      ]
+    },
+    {
+      "id": "nguon",
+      "transition": "dip",
+      "kind": "credits",
+      "chapter": "Ghi chú",
+      "title": "Chuyến đò cuối",
+      "items": [
+        "Nhân vật, bến đò và số liệu đều hư cấu.",
+        "Vị trí Hội An theo hồ sơ 948 của UNESCO.",
+        "Nền địa hình từ Natural Earth.",
+        "Giọng tổng hợp Thiện Minh · VieNeu",
+        "Minh họa và nhạc viết riêng cho phim."
+      ],
+      "duration": 6
+    }
+  ]
+}

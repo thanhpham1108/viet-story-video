@@ -1,0 +1,9 @@
+# CPython 3.12, CPU. FFmpeg comes with imageio-ffmpeg.
+numpy>=2.1,<3
+scipy>=1.14,<2
+soundfile>=0.13,<1
+soxr>=1,<2
+skia-python==144.1
+imageio-ffmpeg>=0.6,<1
+av>=14,<20
+Pillow>=11,<14

@@ -1,0 +1,116 @@
+{
+  "title": "Chiếc áo trở về",
+  "topic": "bible",
+  "voice": "Thiện Minh",
+  "speed": 0.94,
+  "music": false,
+  "effects": false,
+  "pronounce": {
+    "Giuse": "Giu se"
+  },
+  "sources": {
+    "a": "Sáng Thế 37:3–4, 23–24. New American Bible, Revised Edition, USCCB. https://bible.usccb.org/bible/genesis/37",
+    "b": "Sáng Thế 37:28–33. New American Bible, Revised Edition, USCCB. https://bible.usccb.org/bible/genesis/37",
+    "c": "Nhận xét về chiếc áo là góc đọc của người kể, không phải câu Kinh Thánh."
+  },
+  "shots": [
+    {
+      "id": "ao",
+      "kind": "book",
+      "tag": "SÁNG THẾ    /    37:3–4",
+      "title": "Chiếc áo / của Giuse",
+      "cover": [
+        "Sáng Thế",
+        "Chương 37"
+      ],
+      "refs": [
+        "a"
+      ],
+      "lines": [
+        "Trong câu chuyện về Giuse, / có một vật xuất hiện nhiều lần.",
+        "Đó là chiếc áo đặc biệt / cha làm cho cậu."
+      ]
+    },
+    {
+      "id": "can",
+      "kind": "night",
+      "prop": "cistern",
+      "tag": "SÁNG THẾ    /    37:23–24",
+      "title": "Bể chứa / không có nước",
+      "refs": [
+        "a"
+      ],
+      "lines": [
+        "Khi Giuse đến gặp các anh, / họ lột chiếc áo của cậu.",
+        "Rồi họ ném cậu xuống một bể chứa / khi ấy đã cạn nước."
+      ]
+    },
+    {
+      "id": "cha",
+      "kind": "timeline",
+      "title": "Chiếc áo trở về",
+      "rows": [
+        [
+          "37:28",
+          "Giuse bị đưa sang Ai Cập"
+        ],
+        [
+          "37:31–33",
+          "Người cha nhận ra chiếc áo"
+        ]
+      ],
+      "refs": [
+        "b"
+      ],
+      "lines": [
+        "Giuse bị đưa sang Ai Cập.",
+        "Các anh gửi chiếc áo / đã nhúng máu dê về cho cha. / Ông nhận ra áo của con mình."
+      ]
+    },
+    {
+      "id": "nghi",
+      "kind": "question",
+      "tag": "GÓC ĐỌC CỦA NGƯỜI KỂ",
+      "title": "Cùng một chiếc áo, / điều gì đã đổi?",
+      "refs": [
+        "c"
+      ],
+      "hold": 3,
+      "lines": [
+        "Lúc đầu, chiếc áo gợi tình thương. / Còn khi nó trở về, / người cha đã tin điều gì?"
+      ]
+    },
+    {
+      "id": "dap",
+      "kind": "book",
+      "title": "Nỗi đau / của người cha",
+      "cover": [
+        "Sáng Thế",
+        "37:33"
+      ],
+      "refs": [
+        "b"
+      ],
+      "lines": [
+        "Nhìn chiếc áo, người cha tin rằng / con mình đã bị thú dữ ăn thịt."
+      ]
+    },
+    {
+      "id": "nguon",
+      "kind": "credits",
+      "title": "Sáng Thế 37",
+      "items": [
+        "Kể lại các câu 3–4, 23–24 và 28–33.",
+        "Đối chiếu New American Bible, Revised Edition.",
+        "Nguồn văn bản · USCCB",
+        "Câu hỏi về chiếc áo là suy ngẫm của người kể."
+      ],
+      "duration": 6,
+      "refs": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  ]
+}

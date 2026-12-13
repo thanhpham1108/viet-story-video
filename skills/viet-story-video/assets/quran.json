@@ -1,0 +1,85 @@
+{
+  "title": "Chiếc gàu xuống giếng",
+  "topic": "quran",
+  "voice": "Thiện Minh",
+  "speed": 0.94,
+  "music": false,
+  "effects": false,
+  "pronounce": {
+    "Yusuf": "Yu súp"
+  },
+  "sources": {
+    "a": "Qur’an, surah Yusuf, 12:4. Đối chiếu bản Anh ngữ The Clear Quran, Mustafa Khattab. https://quran.com/12/4",
+    "b": "Qur’an, Yusuf, 12:10 và 12:15. The Clear Quran. https://quran.com/12/10 và https://quran.com/12/15",
+    "c": "Qur’an, Yusuf, 12:19. The Clear Quran. https://quran.com/12/19 Đây là lời kể lại bằng tiếng Việt."
+  },
+  "shots": [
+    {
+      "id": "sao",
+      "kind": "night",
+      "prop": "sky",
+      "tag": "YUSUF    /    12:4",
+      "title": "Giấc mơ / mười một ngôi sao",
+      "refs": [
+        "a"
+      ],
+      "lines": [
+        "Yusuf kể với cha về một giấc mơ.",
+        "Trong mơ, cậu thấy 11 ngôi sao, / mặt trời và mặt trăng, / cùng phủ phục trước mình."
+      ]
+    },
+    {
+      "id": "gieng",
+      "kind": "timeline",
+      "title": "Từ lời bàn đến hành động",
+      "rows": [
+        [
+          "12:10",
+          "Lời đề nghị về chiếc giếng"
+        ],
+        [
+          "12:15",
+          "Đưa Yusuf đi"
+        ]
+      ],
+      "refs": [
+        "b"
+      ],
+      "lines": [
+        "Trong số các anh của Yusuf, / một người đề nghị bỏ cậu xuống giếng, / hy vọng có đoàn lữ hành đi qua.",
+        "Rồi các anh đưa Yusuf đi, / cùng quyết định bỏ cậu xuống giếng."
+      ]
+    },
+    {
+      "id": "gau",
+      "kind": "night",
+      "prop": "well",
+      "tag": "YUSUF    /    12:19",
+      "title": "Chiếc gàu / xuống giếng",
+      "refs": [
+        "c"
+      ],
+      "lines": [
+        "Một đoàn lữ hành đến nơi. / Người đi lấy nước thả gàu xuống giếng.",
+        "Điều khiến anh mừng rỡ / là phát hiện một cậu bé."
+      ]
+    },
+    {
+      "id": "nguon",
+      "kind": "credits",
+      "title": "Yusuf",
+      "items": [
+        "Kể lại một đoạn của surah Yusuf.",
+        "Qur’an 12:4, 12:10, 12:15 và 12:19",
+        "Đối chiếu The Clear Quran · Mustafa Khattab",
+        "Hình ảnh mang tính biểu tượng."
+      ],
+      "duration": 6,
+      "refs": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Chiếc áo giữa đường",
+  "topic": "book",
+  "voice": "Thiện Minh",
+  "speed": 0.94,
+  "music": true,
+  "effects": true,
+  "sources": {
+    "sach": "The Æsop for Children, truyện The North Wind and the Sun, trang 109, minh họa Milo Winter, ấn bản 1919. Project Gutenberg #19994. https://www.gutenberg.org/files/19994/19994-h/19994-h.htm Tự kể lại, không dùng hình minh họa của sách.",
+    "goc": "Câu hỏi áp dụng cuối đoạn do người kể đặt ra."
+  },
+  "shots": [
+    {
+      "id": "ao",
+      "kind": "book",
+      "tag": "TRUYỆN NGỤ NGÔN",
+      "title": "Chiếc áo / giữa đường",
+      "cover": [
+        "Gió Bắc",
+        "và Mặt Trời"
+      ],
+      "refs": [
+        "sach"
+      ],
+      "lines": [
+        "Một người đang đi trên đường, / khoác áo kín vai.",
+        "Gió Bắc và Mặt Trời đố nhau / xem ai khiến người ấy cởi áo trước."
+      ]
+    },
+    {
+      "id": "gio",
+      "kind": "wind",
+      "time": "wind",
+      "title": "Gió càng mạnh…",
+      "refs": [
+        "sach"
+      ],
+      "fx": [
+        [
+          0.1,
+          "breeze"
+        ]
+      ],
+      "lines": [
+        "Gió Bắc thổi mỗi lúc một mạnh. / Người đi đường càng kéo áo sát vào mình."
+      ]
+    },
+    {
+      "id": "nang",
+      "kind": "wind",
+      "time": "sun",
+      "title": "Khi nắng lên",
+      "refs": [
+        "sach"
+      ],
+      "lines": [
+        "Đến lượt Mặt Trời. / Nắng ấm dần lên.",
+        "Người đi đường tự cởi chiếc áo."
+      ]
+    },
+    {
+      "id": "hoi",
+      "kind": "question",
+      "tag": "TỪ TRANG SÁCH RA ĐỜI SỐNG",
+      "title": "Điều gì làm người ta / đổi ý?",
+      "hold": 3,
+      "refs": [
+        "goc"
+      ],
+      "lines": [
+        "Khi muốn ai đó đổi ý, / bạn sẽ làm gì để họ thấy an tâm hơn?"
+      ]
+    },
+    {
+      "id": "nguon",
+      "kind": "credits",
+      "title": "Gió Bắc và Mặt Trời",
+      "items": [
+        "Phỏng kể từ The Æsop for Children, tr. 109.",
+        "Project Gutenberg · Sách số 19994",
+        "Câu hỏi cuối là suy ngẫm của người kể."
+      ],
+      "duration": 5,
+      "refs": [
+        "sach",
+        "goc"
+      ]
+    }
+  ]
+}

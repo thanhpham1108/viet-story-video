@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.ttf binary
+*.jpg binary
+*.mp4 binary
+*.png binary
+*.webp binary
+*.gif binary
+media/demo.mp4 export-ignore

@@ -1,0 +1,108 @@
+{
+  "title": "Hai mốc của Hội An",
+  "topic": "history",
+  "voice": "Thiện Minh",
+  "speed": 0.94,
+  "music": true,
+  "effects": true,
+  "pronounce": {
+    "XV": "mười lăm",
+    "XIX": "mười chín",
+    "UNESCO": "U nét cô"
+  },
+  "sources": {
+    "hs": "UNESCO World Heritage Centre, Hoi An Ancient Town. https://whc.unesco.org/en/list/948 Phạm vi thời gian của thương cảng và vị trí.",
+    "nam": "World Heritage Committee, quyết định 23 COM VIII.C.1. https://whc.unesco.org/en/decisions/2637 Dùng năm ghi danh 1999."
+  },
+  "shots": [
+    {
+      "id": "hoi",
+      "kind": "river",
+      "tag": "CÂU HỎI MỞ ĐẦU",
+      "title": "Hội An có từ / năm 1999?",
+      "time": "dawn",
+      "refs": [
+        "nam"
+      ],
+      "lines": [
+        "Nếu một địa danh được ghi tên / vào năm 1999,",
+        "liệu lịch sử của nơi ấy / có bắt đầu từ năm đó?"
+      ]
+    },
+    {
+      "id": "nuoc",
+      "kind": "globe",
+      "point": [
+        108.3286,
+        15.8771
+      ],
+      "place": "Hội An",
+      "title": "Nhìn từ biển",
+      "refs": [
+        "hs"
+      ],
+      "lines": [
+        "Hãy nhìn về phía bờ biển / miền Trung Việt Nam."
+      ]
+    },
+    {
+      "id": "pho",
+      "kind": "map",
+      "point": [
+        108.3286,
+        15.8771
+      ],
+      "place": "Hội An",
+      "zoom": [
+        76,
+        26
+      ],
+      "title": "Bên sông / Thu Bồn",
+      "refs": [
+        "hs"
+      ],
+      "lines": [
+        "Gần cửa sông Thu Bồn, / phố cổ Hội An nằm bên bờ bắc."
+      ]
+    },
+    {
+      "id": "moc",
+      "kind": "timeline",
+      "title": "Hai mốc, hai câu hỏi",
+      "refs": [
+        "hs",
+        "nam"
+      ],
+      "rows": [
+        [
+          "Thế kỷ XV – XIX",
+          "Dấu tích thương cảng"
+        ],
+        [
+          "1999",
+          "Ghi danh di sản thế giới"
+        ]
+      ],
+      "lines": [
+        "Những gì còn lại ở đây / cho ta hình dung một thương cảng / từ thế kỷ XV đến thế kỷ XIX.",
+        "Còn 1999 là năm phố cổ Hội An / được ghi vào Danh mục Di sản thế giới."
+      ]
+    },
+    {
+      "id": "nguon",
+      "kind": "credits",
+      "title": "Phố cổ Hội An",
+      "items": [
+        "Trung tâm Di sản Thế giới UNESCO · hồ sơ 948",
+        "Ủy ban Di sản Thế giới · kỳ họp 23, năm 1999",
+        "Địa hình hiện đại từ Natural Earth.",
+        "Cảnh sông nước là minh họa."
+      ],
+      "duration": 5,
+      "refs": [
+        "hs",
+        "nam"
+      ]
+    }
+  ]
+}

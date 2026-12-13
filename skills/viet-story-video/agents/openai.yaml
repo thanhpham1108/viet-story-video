@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kể chuyện bằng phim"
+  short_description: "Dựng phim kể chuyện tiếng Việt với VieNeu và bản đồ"
+  default_prompt: "Dùng $viet-story-video dựng một phim kể chuyện tiếng Việt từ tài liệu này, có minh họa chuyển động, giọng VieNeu ngắt nghỉ và phụ đề khớp lời."
